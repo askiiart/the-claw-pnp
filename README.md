@@ -1,5 +1,13 @@
 # The Claw - pick-and-place head
 
+**WARNING: VERY OUTDATED**
+
+This branch is highly outdated, and for the foreseeable future will not be kept updated. If you would like to use the openbuilds 2020 variant, use the main (ender-3) branch for all files but the head itself, and update the head to match the latest version.
+
+###### If you need it, I'm willing to update the openbuilds variant upon request, just file an issue. And if you know how to make a base then add a mounting style so that it's maintainable to support both, *please* tell me or send a PR.
+
+---
+
 A relatively cheap way to do manual pick and place by converting a 3D printer.
 
 ![image](/assets/pnp-head.png)
