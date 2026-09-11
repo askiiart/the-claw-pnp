@@ -17,7 +17,7 @@ Just print all the parts, then assemble it all together - it should be pretty se
 - There is a spring resting between the lower shaft and the roof, which is used to keep the component pressed down while allowing it to press into the bed without breaking anything..
 - The nozzle is mounted using a silicone connector which has the lower shaft tip on one size and the nozzle on the other to ensure proper fit.
 
-The silicone is used to make nozzles fit properly - creating the mold is left as an exercise to the reader, as nozzle dimensions aren't available, hence the components are required to create the silicone mold.
+The silicone is used to make nozzles fit properly - creating the mold is left as an exercise to the reader. However, after the rest of the head is finalized I'll be working on adopting an existing model in order to use luer lock needles with just a 3D printed socket.
 
 ## Wiring
 
